@@ -100,6 +100,10 @@ model Product {
   description   String
   categoryId    String
   images        String[]
+  scentFamily   String?
+  mood          String?
+  occasion      String?
+  intensity     String?
   isFeatured    Boolean          @default(false)
   isActive      Boolean          @default(true)
   createdAt     DateTime         @default(now())

@@ -36,11 +36,11 @@ export function CategoryShowcase({ categories }: { categories: Category[] }) {
       <div className="mx-auto max-w-[1400px] px-5 sm:px-8 lg:px-12">
         <Reveal className="mb-16 flex flex-col items-baseline justify-between gap-6 sm:flex-row">
           <div>
-            <p className="text-[10px] uppercase tracking-[0.5em] text-brand-gold">
+            <p className="text-[10px] uppercase tracking-[0.5em] text-brand-rose">
               Chapter II
             </p>
             <h2 className="mt-3 font-display text-[clamp(2.4rem,5vw,4rem)] font-light leading-[0.95] tracking-[-0.01em] text-ink">
-              Explore <em className="italic text-brand-gold">by note</em>
+              Explore <em className="italic text-brand-rose">by note</em>
             </h2>
           </div>
           <Link
@@ -48,7 +48,7 @@ export function CategoryShowcase({ categories }: { categories: Category[] }) {
             className="group flex items-center gap-3 text-[11px] uppercase tracking-[0.32em] text-ink/70 transition-colors hover:text-ink"
           >
             All chapters
-            <span className="inline-block h-px w-10 bg-ink/40 transition-all duration-500 group-hover:w-14 group-hover:bg-brand-gold" />
+            <span className="inline-block h-px w-10 bg-ink/40 transition-all duration-500 group-hover:w-14 group-hover:bg-brand-rose" />
           </Link>
         </Reveal>
 
@@ -92,25 +92,25 @@ function CategoryCard({
         index === 1 ? "lg:translate-y-10" : index === 2 ? "lg:translate-y-4" : ""
       }`}
     >
-      <div className={`relative overflow-hidden bg-ink/5 ${heightCls}`}>
+      <div className={`relative overflow-hidden rounded-t-[90px] bg-ink/5 shadow-[0_18px_70px_rgba(46,42,39,0.08)] ${heightCls}`}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={image}
           alt={category.name}
           className="size-full object-cover transition-transform duration-[1400ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover/cat:scale-[1.06]"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-ink/55 via-ink/10 to-transparent opacity-90 transition-opacity duration-500 group-hover/cat:opacity-70" />
+        <div className="absolute inset-0 bg-gradient-to-t from-ink-soft/65 via-brand-rose/10 to-transparent opacity-90 transition-opacity duration-500 group-hover/cat:opacity-75" />
 
         <div className="absolute inset-x-6 bottom-6 flex items-end justify-between">
           <div>
-            <p className="text-[10px] uppercase tracking-[0.32em] text-brand-gold">
+            <p className="text-[10px] uppercase tracking-[0.32em] text-brand-rose">
               Chapitre · 0{index + 1}
             </p>
             <h3 className="mt-2 font-display text-3xl font-light leading-none text-parchment sm:text-4xl">
               {category.name}
             </h3>
           </div>
-          <span className="inline-flex size-10 items-center justify-center rounded-full border border-parchment/70 text-parchment transition-all duration-500 group-hover/cat:bg-brand-gold group-hover/cat:text-ink">
+          <span className="inline-flex size-10 items-center justify-center rounded-full border border-parchment/70 text-parchment transition-all duration-500 group-hover/cat:bg-brand-rose group-hover/cat:text-ink">
             →
           </span>
         </div>

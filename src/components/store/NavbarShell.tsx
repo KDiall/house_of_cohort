@@ -72,6 +72,13 @@ export function NavbarShell({
             ))}
           </nav>
 
+          <Link
+            href="/fragrance-finder"
+            className="hidden rounded-full border border-brand-gold/60 px-4 py-2 text-[10px] uppercase tracking-[0.28em] text-ink transition-colors hover:bg-brand-gold hover:text-ink lg:inline-flex"
+          >
+            Find Your Scent
+          </Link>
+
           {userSlot}
 
           <Link
@@ -99,10 +106,11 @@ export function NavbarShell({
       </div>
 
       {/* mobile nav */}
-      <nav className="flex items-center justify-center gap-6 border-t border-ink/8 px-4 py-2.5 md:hidden">
+      <nav className="flex items-center justify-center gap-5 border-t border-ink/8 px-4 py-2.5 md:hidden">
         {NAV_LINKS.map((link) => (
           <NavLink key={link.href} {...link} compact />
         ))}
+        <NavLink href="/fragrance-finder" label="Finder" compact />
       </nav>
     </header>
   );

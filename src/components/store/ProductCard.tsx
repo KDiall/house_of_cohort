@@ -1,6 +1,7 @@
 import Link from "next/link";
 
 import { formatSLE } from "@/lib/utils";
+import { ProductImage } from "./ProductImage";
 
 export type ProductCardData = {
   slug: string;
@@ -30,23 +31,14 @@ export function ProductCard({ product }: { product: ProductCardData }) {
   return (
     <Link
       href={`/products/${product.slug}`}
-      className="group/card relative flex flex-col"
+      className="group/card relative flex flex-col rounded-t-[120px] bg-parchment-soft p-3 shadow-[0_18px_70px_rgba(46,42,39,0.07)] transition-transform duration-500 hover:-translate-y-1"
     >
-      <div className="relative aspect-[4/5] w-full overflow-hidden rounded-t-[120px] bg-parchment-deep">
-        {heroImage ? (
-          // eslint-disable-next-line @next/next/no-img-element
-          <img
-            src={heroImage}
-            alt={product.name}
-            className="size-full object-cover transition-transform duration-[1100ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover/card:scale-[1.04]"
-          />
-        ) : (
-          <div className="flex h-full items-center justify-center bg-gradient-to-b from-parchment-deep to-parchment">
-            <span className="font-display text-[8rem] italic leading-none text-ink/15">
-              {product.name.charAt(0)}
-            </span>
-          </div>
-        )}
+      <div className="relative aspect-[4/5] w-full overflow-hidden rounded-t-[110px] bg-parchment-deep">
+        <ProductImage
+          src={heroImage}
+          alt={product.name}
+          fallbackLabel={product.name}
+        />
 
         {/* corner caption */}
         <div className="pointer-events-none absolute left-4 top-4 flex items-center gap-2 text-[10px] uppercase tracking-[0.32em] text-ink/55">
@@ -55,7 +47,7 @@ export function ProductCard({ product }: { product: ProductCardData }) {
         </div>
 
         {stock === 0 && (
-          <span className="absolute right-4 top-4 rounded-full border border-ink/60 bg-parchment/85 px-3 py-1 text-[10px] uppercase tracking-[0.28em] text-ink backdrop-blur-sm">
+          <span className="absolute right-4 top-4 rounded-full border border-ink/30 bg-parchment/85 px-3 py-1 text-[10px] uppercase tracking-[0.28em] text-ink backdrop-blur-sm">
             Sold out
           </span>
         )}
@@ -71,8 +63,8 @@ export function ProductCard({ product }: { product: ProductCardData }) {
         </div>
       </div>
 
-      <div className="flex items-baseline justify-between gap-4 pt-5">
-        <h3 className="font-display text-xl font-light leading-tight text-ink transition-colors duration-300 group-hover/card:text-brand-gold sm:text-2xl">
+      <div className="flex items-baseline justify-between gap-4 px-1 pt-5">
+        <h3 className="font-display text-xl font-light leading-tight text-ink transition-colors duration-300 group-hover/card:text-brand-rose sm:text-2xl">
           {product.name}
         </h3>
         <span className="shrink-0 font-display text-base tabular-nums text-ink/85 sm:text-lg">
@@ -80,7 +72,7 @@ export function ProductCard({ product }: { product: ProductCardData }) {
         </span>
       </div>
 
-      <div className="mt-1 h-px w-full bg-ink/12" />
+      <div className="mx-1 mt-3 h-px bg-brand-rose/20" />
     </Link>
   );
 }

@@ -14,19 +14,19 @@
   --font-display: var(--font-fraunces), var(--font-cormorant), Georgia, serif;
 
   /* Brand palette */
-  --color-brand-black:      #0A0A0A;
-  --color-brand-gold:       #C9A84C;
-  --color-brand-white:      #FAFAFA;
-  --color-brand-gold-light: #E8D49E;
+  --color-brand-black:      #2E2A27;
+  --color-brand-gold:       #C8A96A;
+  --color-brand-white:      #F8F5EF;
+  --color-brand-gold-light: #E6D2A2;
 
   /* Editorial extensions */
-  --color-parchment:        #F4EFE6;
-  --color-parchment-deep:   #ECE4D3;
-  --color-parchment-soft:   #FAF6EE;
-  --color-ink:              #1A1814;
-  --color-ink-soft:         #2A2620;
-  --color-brand-rose:       #B8857A;
-  --color-brand-moss:       #5C6B58;
+  --color-parchment:        #F8F5EF;
+  --color-parchment-deep:   #EFE7D8;
+  --color-parchment-soft:   #FFFDF8;
+  --color-ink:              #2E2A27;
+  --color-ink-soft:         #3F4A3C;
+  --color-brand-rose:       #D9AFA3;
+  --color-brand-moss:       #9DA891;
 
   /* Motion */
   --ease-editorial:         cubic-bezier(0.65, 0, 0.35, 1);
@@ -70,30 +70,30 @@
 }
 
 :root {
-  --background: #FAFAFA;
-  --foreground: #0A0A0A;
-  --gold: #C9A84C;
-  --card: #FAFAFA;
-  --card-foreground: #0A0A0A;
-  --popover: #FAFAFA;
-  --popover-foreground: #0A0A0A;
-  --primary: #C9A84C;
-  --primary-foreground: #0A0A0A;
-  --secondary: oklch(0.97 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.556 0 0);
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
+  --background: #F8F5EF;
+  --foreground: #2E2A27;
+  --gold: #C8A96A;
+  --card: #FFFDF8;
+  --card-foreground: #2E2A27;
+  --popover: #FFFDF8;
+  --popover-foreground: #2E2A27;
+  --primary: #3F4A3C;
+  --primary-foreground: #F8F5EF;
+  --secondary: #EFE7D8;
+  --secondary-foreground: #2E2A27;
+  --muted: #EFE7D8;
+  --muted-foreground: #7A7065;
+  --accent: #D9AFA3;
+  --accent-foreground: #2E2A27;
   --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.922 0 0);
-  --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
-  --chart-1: oklch(0.87 0 0);
-  --chart-2: oklch(0.556 0 0);
-  --chart-3: oklch(0.439 0 0);
-  --chart-4: oklch(0.371 0 0);
-  --chart-5: oklch(0.269 0 0);
+  --border: #D8C8B0;
+  --input: #D8C8B0;
+  --ring: #D9AFA3;
+  --chart-1: #C8A96A;
+  --chart-2: #D9AFA3;
+  --chart-3: #9DA891;
+  --chart-4: #B78A8A;
+  --chart-5: #3F4A3C;
   --radius: 0.625rem;
   --sidebar: oklch(0.985 0 0);
   --sidebar-foreground: oklch(0.145 0 0);
